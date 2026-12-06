@@ -16,7 +16,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Launch Autodesk Fusion 360 and open a fresh design. Choose Create Sketch and select the Front Plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174840.png)
 
 2. Establish the horizontal and vertical axes by drawing construction lines through the origin. Change their line type to Centerline.
 
@@ -26,15 +26,16 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 5. Remove the extra line portions using Trim, leaving the required geometry between the inner and outer circles.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174846.png)
 
 6. Use the Circular Pattern feature to repeat the selected line geometry six times around the center point.
 
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174852.png)
+
 7. Modify the circular profiles by trimming their unwanted upper and lower sections to obtain the required internal openings.
 
-![image alt]()
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174857.png)
 
 8. Draw the reference lines according to the specified dimensions of 60 mm, 50 mm and 20 mm.
 
@@ -44,29 +45,29 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 11. Join the outer circular profiles using straight lines to form the required connecting edges.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174903.png)
 
 12. Draw additional connecting arcs using a 20 mm radius circle. Apply Tangent constraints wherever necessary to achieve smooth connections.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174909.png)
 
 13. Trim the unnecessary portions of the circles and connecting lines to obtain the required outer shape.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174914.png)
 
 14. Select the necessary sketch elements and apply the Mirror command using the centerline as the reference axis.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174920.png)
 
 15. Select Finish Sketch.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174926.png)
 
 16. Use the Extrude feature on the required profile to complete the solid geometry.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174930.png)
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174935.png)
 
 17. Open the Drawing workspace and generate the drawing view using the ISO standard.
 
@@ -76,11 +77,10 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ### 3D Model
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174940.png)
 
-### 2D Engineering Drawing
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/a01b96dfcd4d5b64ad1a1a06261df3e036a2679b/Screenshot%202026-12-06%20174946.png)
 
 ## RESULT
 
